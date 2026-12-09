@@ -567,7 +567,7 @@ let PR=[];
 const pdfOf=id=>PR.find(x=>x.id==id)||PB.find(x=>x.id==id);
 async function pblob(id){const b=pdfOf(id);if(!b)return null;if(b.url){const r=await fetch(b.url);if(!r.ok)throw 0;return await r.blob()}return idbp("get",id)}
 async function loadPdfList(){if(!/^https?:/.test(location.protocol))return;try{const a=await(await fetch("books/pdf.json",{cache:"no-cache"})).json();
-PR=(Array.isArray(a)?a:[]).filter(e=>e&&e.file&&e.cat).map(e=>({id:"r_"+(e.id||e.file),t:e.t||e.file,a:e.a||"",desc:e.desc||"",cat:e.cat,lang:e.lang||"uz",size:e.size||0,np:e.np||0,cover:e.cover?"books/"+e.cover:"",url:"books/"+e.file,r:1}));if(LS.v=="odd")vOdd()}catch(_){}}
+PR=(Array.isArray(a)?a:[]).filter(e=>e&&e.file&&e.cat).map(e=>({id:"r_"+(e.id||e.file),t:e.t||e.file,a:e.a||"",desc:e.desc||"",cat:e.cat,lang:e.lang||"uz",size:e.size||0,np:e.np||0,cover:e.cover?(/^https?:/.test(e.cover)?e.cover:"books/"+e.cover):"",url:/^https?:/.test(e.file)?e.file:"books/"+e.file,r:1}));if(LS.v=="odd")vOdd()}catch(_){}}
 function osel(w,k,v){OS[w][k]=v;lss("h100os",OS);go()}
 const HDR=w=>`<div class="seg"><button class="${OS[w].l=="uz"?"on":""}" onclick="osel('${w}','l','uz')">O‘zbekcha</button><button class="${OS[w].l=="ar"?"on":""}" onclick="osel('${w}','l','ar')">Arabcha</button></div><div class="chips">${CATS.map(c=>`<button class="${OS[w].c==c?"on":""}" onclick="osel('${w}','c','${c}')">${c}</button>`).join("")}</div>`;
 const optC=(c)=>CATS.map(x=>`<option ${x==c?"selected":""}>${x}</option>`).join(""),optL=l=>`<option value="uz" ${l=="uz"?"selected":""}>O‘zbekcha</option><option value="ar" ${l=="ar"?"selected":""}>Arabcha</option>`;
@@ -608,7 +608,7 @@ msg("Ro‘yxat yangilanmoqda…");await ghList("books/pdf.json",a=>[...a,Object.
 const id="p"+Date.now();await idbp("put",id,f);PB.push(Object.assign({id,cover:cov,d:Date.now()},e));lss("h100pdf",PB);return"Faqat shu qurilmada saqlandi. Talabalarga ko‘rsatish uchun «GitHub ulash» ni bosing."})}
 async function delP(id){if(!confirm("Bu PDF kitob va undagi belgilar o‘chirilsinmi?"))return;try{await idbp("del",id)}catch(e){}PB=PB.filter(b=>b.id!=id);delete HL[id];lss("h100pdf",PB);lss("h100hl",HL);vOdd()}
 async function delShared(id){const b=PR.find(x=>x.id==id);if(!b||!confirm("Bu PDF hamma talabadan o‘chirilsinmi?"))return;
-try{await ghList("books/pdf.json",a=>a.filter(e=>"books/"+e.file!=b.url));for(const f of[b.url,b.cover].filter(Boolean)){const c=await ghApi("GET",f);if(c)await ghApi("DELETE",f,{message:"O‘chirish",sha:c.sha})}PR=PR.filter(x=>x.id!=id);vOdd()}catch(e){alert("O‘chirib bo‘lmadi: "+e.message)}}
+try{await ghList("books/pdf.json",a=>a.filter(e=>"books/"+e.file!=b.url&&e.file!=b.url));for(const f of[b.url,b.cover].filter(x=>x&&!/^https?:/.test(x))){const c=await ghApi("GET",f);if(c)await ghApi("DELETE",f,{message:"O‘chirish",sha:c.sha})}PR=PR.filter(x=>x.id!=id);vOdd()}catch(e){alert("O‘chirib bo‘lmadi: "+e.message)}}
 /* ---- PDF o‘qish paneli: uzluksiz sahifalar ---- */
 async function loadPJ(){if(PJ)return PJ;PJ=await import("./pdf.min.mjs");PJ.GlobalWorkerOptions.workerSrc="./pdf.worker.min.mjs";return PJ}
 async function vPdf(id){const b=pdfOf(id);if(!b){LS.v="odd";go();return}
