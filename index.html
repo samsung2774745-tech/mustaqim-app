@@ -4,7 +4,7 @@
 <title>Mustaqim Kutubxonasi</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#13261f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mustaqim">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
-:root{--bg:#f6f3ea;--card:#fffdf7;--tx:#1f2a24;--mu:#66705f;--ac:#2d6a4f;--ac2:#e9f2ea;--ln:#d9d4c3;--bad:#b3402f;--ok:#2d6a4f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f6f3ea;--card:#fffdf7;--tx:#1f2a24;--mu:#66705f;--ac:#2d6a4f;--ac2:#e9f2ea;--ln:#d9d4c3;--bad:#b3402f;--ok:#2d6a4f;color-scheme:light;box-sizing:border-box;padding-top:calc(max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px)) + var(--tg-content-safe-area-inset-top,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
 :root[data-tone="sariq"]{--bg:#f2e5b5;--card:#faf1cf;--tx:#3a3118;--mu:#75663f;--ln:#d9c68a;--ac:#7a5200;--ac2:#efdf9d}
 :root[data-tone="kulrang"]{--bg:#e2e3e5;--card:#f1f2f3;--tx:#26292d;--mu:#62676d;--ln:#c5c8cc;--ac:#2f5d50;--ac2:#dde4e2}
 :root[data-tone="yashil"]{--bg:#dfeadb;--card:#eef5ea;--tx:#20301f;--mu:#55694f;--ln:#bccfb6;--ac:#2d6a4f;--ac2:#d1e4cd}
@@ -43,7 +43,7 @@ a.btn{display:inline-block;font:inherit;font-size:15px;color:var(--ac);border:1p
 .mp b{display:block;color:#2a2418;font-size:10px;margin:2px 0}
 .mp .ar2{font:12px/1.9 "Amiri","Noto Naskh Arabic","Traditional Arabic",serif}
 body.fx.rd .top,body.fx.rd .bright,body.fx.rd .tn,body.fx.rd #nav,body.fx.rd .ctl,body.fx.rd .ft{display:none}
-#fxb{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;z-index:90;opacity:.6;display:none;width:42px;height:42px;padding:0;border-radius:50%}
+#fxb{position:fixed;top:calc(calc(max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px)) + var(--tg-content-safe-area-inset-top,0px)) + 8px);right:8px;z-index:90;opacity:.6;display:none;width:42px;height:42px;padding:0;border-radius:50%}
 body.fx.rd #fxb{display:block}
 .w{border-radius:6px;cursor:pointer;padding:0 2px}.w.hid{color:transparent;background:var(--ac2);border-bottom:2px dashed var(--ac)}
 .o.ok{border-color:#2d8a58;background:var(--ac2)}.o.no{border-color:#c0563b}
@@ -219,7 +219,7 @@ button>[class^=i-]:only-child{margin-right:0}
 .pda{display:flex;gap:8px;margin-top:auto;padding-top:10px}.pda .p{flex:1;padding:9px 12px;font-size:14px}
 .pda .fv2,.pda .x2{flex:none;width:40px;height:40px;padding:0;display:grid;place-items:center;border-radius:12px;color:var(--mu)}
 .pda svg{width:18px;height:18px}.fv2.on{color:#c8553d}.fv2.on svg{fill:currentColor}
-.pbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px;margin:0 -18px 10px;padding:8px 14px;background:var(--bg);border-bottom:1px solid var(--ln)}
+.pbar{position:sticky;top:calc(max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px)) + var(--tg-content-safe-area-inset-top,0px));z-index:30;display:flex;align-items:center;gap:6px;margin:0 -18px 10px;padding:8px 14px;background:var(--bg);border-bottom:1px solid var(--ln)}.pbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:200px;background:var(--bg)}
 .pb0{width:38px;height:38px;padding:0;border:0;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:19px;line-height:1;box-shadow:var(--sh);flex:none;color:var(--tx)}
 .pnum{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;font-size:14px}.pnum input{width:64px;padding:7px 6px;text-align:center;border-radius:10px}
 .ptools{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:80;display:flex;gap:2px;background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:6px;box-shadow:0 10px 30px rgba(60,45,15,.18);width:calc(100% - 24px);max-width:480px}
