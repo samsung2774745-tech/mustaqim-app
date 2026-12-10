@@ -288,20 +288,19 @@ body.pfs .pbar,body.pfs .ptools,body.pfs .top,body.pfs .bsm,body.pfs #pmsg{displ
 .pflip.b{transform-origin:100% 50%}.pflip.b::after{background:linear-gradient(to right,rgba(0,0,0,.45),rgba(0,0,0,.05) 70%)}
 .pflip.go{transition:transform .6s cubic-bezier(.45,.05,.55,.95),opacity .6s ease-in}.pflip.go::after{opacity:1}
 .pflip.f.go{transform:perspective(1600px) rotateY(-100deg) skewY(-3deg);opacity:.6}.pflip.b.go{transform:perspective(1600px) rotateY(100deg) skewY(3deg);opacity:.6}
-.hkc{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:16px 16px 12px 20px;margin:4px 0 14px;box-shadow:var(--sh);overflow:hidden}
-.hkc::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;background:var(--gold,var(--ac))}
-.hkh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.hkh b{font:700 21px "Cormorant Garamond",Georgia,serif}.hkh span{color:var(--mu);font-size:13px}
-.hki{position:relative;border-radius:14px;overflow:hidden;max-height:190px}.hki img{display:block;width:100%}
-.hki::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,var(--card))}
-.hkt{position:relative;margin-top:12px;font-size:15.5px;line-height:1.6;max-height:5em;overflow:hidden}
-.hkt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.4em;background:linear-gradient(transparent,var(--card))}
-.hkc.on .hki{max-height:none}.hkc.on .hki::after,.hkc.on .hkt::after{display:none}.hkc.on .hkt{max-height:none}
-.hkf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--ln)}
-.hkm{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:20px;padding:9px 16px;background:var(--ac2);color:var(--tx);font-weight:600;font-size:14px}.hkm svg{transition:.25s}.hkc.on .hkm svg{transform:rotate(180deg)}
-.hkl{display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--mu);font-size:13.5px;padding:6px 0}
 .ibn{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:14px;margin:4px 0 14px;box-shadow:var(--sh)}
 .ibn img{width:52px;height:52px;border-radius:14px;flex:none}.ibn div{flex:1;min-width:0}.ibn b{display:block;font-size:15px}.ibn small{display:block;color:var(--mu);font-size:12.5px;margin-top:2px;line-height:1.35}
 .ibn .p{flex:none;border-radius:22px;padding:10px 16px;font-size:14px}.ibx{flex:none;border:0;background:none;color:var(--mu);padding:4px;width:30px;height:30px;display:grid;place-items:center}.ibx svg{width:16px;height:16px}
+.hkc{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:12px 14px 10px 18px;margin:4px 0 14px;box-shadow:var(--sh);overflow:hidden}
+.hkc::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--gold)}
+.hkh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.hkh b{font:700 18px "Cormorant Garamond",Georgia,serif}.hkh span{color:var(--mu);font-size:12px}
+.hkr{display:flex;gap:12px;align-items:flex-start}
+.hki{flex:none;width:72px;height:72px;border-radius:12px;overflow:hidden}.hki img{display:block;width:100%;height:100%;object-fit:cover}
+.hkt{flex:1;min-width:0;font-size:13.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hkf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.hkm{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:14px;padding:5px 11px;background:var(--ac2);color:var(--tx);font-weight:600;font-size:12.5px;white-space:nowrap}.hkm svg{transition:.25s}
+.hkl{display:inline-flex;align-items:center;gap:5px;border:0;background:none;color:var(--mu);font-size:12px;padding:4px 0;min-width:0}.hkl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hkx{display:none!important}.hkc.on .hkx{display:block!important}.hkc.on .hkp{display:none}.hkc.on .hkr{flex-direction:column}.hkc.on .hki{width:100%;height:auto}.hkc.on .hki img{height:auto}.hkc.on .hkt{display:block;-webkit-line-clamp:unset;font-size:14.5px}.hkc.on .hkm svg{transform:rotate(180deg)}
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 </head><body>
@@ -567,15 +566,17 @@ $("#lq").oninput=e=>{LQ=e.target.value;shelf()};chips();shelf()}
 let HK=null;async function loadHK(){try{const a=await(await fetch("books/hikmat.json",{cache:"no-cache"})).json();HK=Array.isArray(a)?a:[]}catch(e){HK=[]}const s=$("#hks");if(s&&LS.v=="lib")s.innerHTML=hkH()}
 const UZM=["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"];
 function hkH(){const x=HK&&HK[0];if(!x)return"";const dt=x.d?(+x.d.slice(8,10))+"-"+UZM[+x.d.slice(5,7)-1]:"";
-return `<article class="hkc"><div class="hkh"><b>Kunlik eslatma</b><span>${dt}</span></div><div class="hki"><img src="books/${E(x.img)}" alt="" loading="lazy"></div><div class="hkt">${E(x.t).replace(/\n/g,"<br>")}</div><div class="hkf"><button class="hkm" onclick="const c=this.closest('.hkc');c.classList.toggle('on');this.firstChild.textContent=c.classList.contains('on')?'Yopish ':'Davomini o‘qish '">Davomini o‘qish <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button class="hkl" onclick="hkOpen('${E(x.u)}')"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.5 11.8 17 7.3c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.6.8-1.1.5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.3-.1l-6.9 4.3-3-.9c-.6-.2-.6-.6.3-.9z" fill="#fff"/></svg>@Mustaqim_Academy</button></div></article>`}
-function insH(){try{if(matchMedia("(display-mode: standalone)").matches||localStorage.getItem("h100insx")||(TG&&LS.tghs))return""}catch(e){}
+return `<article class="hkc"><div class="hkh"><b>Kunlik eslatma</b><span>${dt}</span></div><div class="hkr"><div class="hki"><img src="books/${E(x.img)}" alt="" loading="lazy"></div><div class="hkt hkp">${E(x.t.replace(/\s*\n\s*/g," "))}</div><div class="hkt hkx">${E(x.t).replace(/\n/g,"<br>")}</div></div><div class="hkf"><button class="hkm" onclick="const c=this.closest('.hkc');c.classList.toggle('on');this.firstChild.textContent=c.classList.contains('on')?'Yopish ':'Davomini o‘qish '">Davomini o‘qish <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button class="hkl" onclick="hkOpen('${E(x.u)}')"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.5 11.8 17 7.3c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.6.8-1.1.5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.3-.1l-6.9 4.3-3-.9c-.6-.2-.6-.6.3-.9z" fill="#fff"/></svg><span>@Mustaqim_Academy</span></button></div></article>`}
+function insH(){try{if((!TG&&matchMedia("(display-mode: standalone)").matches)||localStorage.getItem("h100insx")||(TG&&LS.tghs))return""}catch(e){}
 return `<div class="ibn"><img src="icon-192.png" alt=""><div><b>Mustaqim Kutubxonasi ilovasi</b><small>Telefoningizga o‘rnating — bir bosishda ochiladi</small></div><button class="p" onclick="appIns()">O‘rnatish</button><button class="ibx" onclick="try{localStorage.setItem('h100insx','1')}catch(e){}$('#ibn').innerHTML=''" aria-label="Yopish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>`}
+try{TG&&TG.onEvent&&TG.onEvent("homeScreenAdded",()=>{LS.tghs=1;sl();const b=$("#ibn");if(b)b.innerHTML=""})}catch(e){}
 try{if(TG&&TG.checkHomeScreenStatus&&TG.isVersionAtLeast("8.0"))TG.checkHomeScreenStatus(s=>{if(s=="added"){LS.tghs=1;sl();const b=$("#ibn");if(b)b.innerHTML=""}})}catch(e){}
 function hkOpen(u){try{if(TG&&Telegram.WebApp.openTelegramLink){Telegram.WebApp.openTelegramLink(u);return}}catch(e){}open(u,"_blank")}
 let BIP=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();BIP=e});
 function appIns(){try{if(TG&&TG.addToHomeScreen&&TG.isVersionAtLeast&&TG.isVersionAtLeast("8.0")){TG.addToHomeScreen();return}}catch(e){}
+if(TG){if(confirm("Telegram’ingiz eski versiyada, shuning uchun ilovani bu yerdan qo‘sha olmaydi. Brauzerda ochib, o‘sha yerdan o‘rnatamizmi?"))try{TG.openLink(location.href.split("#")[0])}catch(e){open(location.href,"_blank")}return}
 if(BIP){BIP.prompt();BIP.userChoice.finally(()=>{BIP=null});return}
-if(matchMedia("(display-mode: standalone)").matches){alert("Ilova allaqachon o‘rnatilgan");return}
+if(!TG&&matchMedia("(display-mode: standalone)").matches){alert("Ilova allaqachon o‘rnatilgan");return}
 alert(/iPhone|iPad/.test(navigator.userAgent)?"Safari’da pastdagi «Ulashish» tugmasini bosing, so‘ng «Bosh ekranga qo‘shish» ni tanlang.":"Brauzer menyusini (⋮) oching va «Bosh ekranga qo‘shish» yoki «Ilovani o‘rnatish» ni bosing.")}
 function bmList(){const bms=[];allB().forEach(b=>(LS.bm[b.id]||[]).forEach(n=>bms.push([b,n])));document.body.insertAdjacentHTML("beforeend",`<div id="bml" class="mdlb" onclick="if(event.target==this)this.remove()"><div class="c" style="max-width:420px;width:100%;margin:0;max-height:85vh;overflow:auto"><h2>Xatcho‘plar</h2>${bms.map(([b,n])=>`<button class="o" onclick="$('#bml').remove();ob('${b.id}',${n})"><b>${E(b.t)}</b> · № ${n}<br><span class="mu">${E(itT(b,n))}</span></button>`).join("")}<button onclick="$('#bml').remove()" style="margin-top:8px">Yopish</button></div></div>`)}
 function sampleCsv(){const t='raqam,sarlavha,arabcha matn,tarjima,foydalar,manba\n1,Namuna sarlavha,"إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",Amallar niyatga bog‘liq,Foyda 1|Foyda 2,Buxoriy 1\n';const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\uFEFF"+t],{type:"text/csv"}));a.download="namuna-kitob.csv";a.click()}
@@ -655,7 +656,7 @@ function cyr1(t){const up=m=>m[0]!=m[0].toLowerCase();
 return t.replace(/([oOgG])[‘ʻ'’`]/g,(m,c)=>c=="o"?"ў":c=="O"?"Ў":c=="g"?"ғ":"Ғ").replace(/[’ʼ']/g,"ъ")
 .replace(/(sh|ch|yo|yu|ya|ye|ng)/gi,m=>{const r={sh:"ш",ch:"ч",yo:"ё",yu:"ю",ya:"я",ye:"е",ng:"нг"}[m.toLowerCase()];return up(m)?(m[1]!=m[1].toLowerCase()?r.toUpperCase():r[0].toUpperCase()+r.slice(1)):r})
 .replace(/(^|[^A-Za-zА-Яа-яЎўҒғҚқҲҳ])([eE])/g,(m,p,e)=>p+(e=="E"?"Э":"э")).replace(/[A-Za-z]/g,c=>{const r=CY[c.toLowerCase()];return r?(c==c.toLowerCase()?r:r.toUpperCase()):c})}
-const cyr=t=>t.split(/(CSV|JSON|PDF|MB|Excel|Sheets|Google|YouTube|mp3|Lat)/).map((x,i)=>i%2?x:cyr1(x)).join("");
+const cyr=t=>t.split(/(@[\w.]+|https?:\/\/\S+|CSV|JSON|PDF|MB|Excel|Sheets|Google|YouTube|mp3|Lat)/).map((x,i)=>i%2?x:cyr1(x)).join("");
 const CYR=gp("h100sc",0)==1;
 function cvt(n){if(!CYR||!n)return;const w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentElement&&t.parentElement.closest("[lang=ar],script,style,textarea,.textLayer")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let t;while(t=w.nextNode()){if(/[A-Za-z]/.test(t.nodeValue)){const v=cyr(t.nodeValue);if(v!==t.nodeValue)t.nodeValue=v}}}
 if(CYR)new MutationObserver(ms=>ms.forEach(m=>{m.addedNodes.forEach(n=>{if(n.nodeType==1)cvt(n);else if(n.parentElement)cvt(n.parentElement)});if(m.type=="characterData")cvt(m.target.parentElement)})).observe(document.body,{childList:true,subtree:true,characterData:true});
