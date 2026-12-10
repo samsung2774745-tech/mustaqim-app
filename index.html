@@ -326,7 +326,7 @@ h1,#ttl{font-size:21px}.sub{font-size:11.5px}
 .lb>b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;line-height:1.3;margin-top:7px;font-weight:600}
 .lb>small{display:block;color:var(--mu);font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bnav{padding:6px 4px;border-radius:22px}.bnav button{font-size:10px;gap:2px}.bnav button svg{width:20px;height:20px}.bnav .mid{width:52px;height:52px;margin-top:-26px}.bnav .mid svg{width:22px;height:22px}
-</style>
+.insov{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:24px}.insbx{background:#faf6ee;border-radius:22px;padding:24px 20px;max-width:340px;width:100%;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}.insbx img{width:72px;height:72px;border-radius:18px}.insbx b{font-size:20px}.insbx small{opacity:.75;line-height:1.4}.insbx .p{width:100%;padding:14px;font-size:16px}.insno{background:none;border:0;opacity:.6;padding:8px;font:inherit;color:inherit}</style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 </head><body>
 <div class="ar bsm" dir="rtl" lang="ar">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
@@ -601,7 +601,9 @@ try{TG&&TG.onEvent&&TG.onEvent("homeScreenAdded",()=>{window.TGHS="added";const 
 try{if(TG&&TG.checkHomeScreenStatus&&TG.isVersionAtLeast("8.0"))TG.checkHomeScreenStatus(s=>{window.TGHS=s;if(s=="added"){const b=$("#ibn small");if(b)b.textContent="Bosh ekranda bor — yana qo‘shsa ham bo‘ladi"}})}catch(e){}
 function hkOpen(u){try{if(TG&&Telegram.WebApp.openTelegramLink){Telegram.WebApp.openTelegramLink(u);return}}catch(e){}open(u,"_blank")}
 let BIP=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();BIP=e});
-function appIns(){try{if(TG&&window.TGHS!="unsupported"&&TG.addToHomeScreen&&TG.isVersionAtLeast&&TG.isVersionAtLeast("8.0")){TG.addToHomeScreen();return}}catch(e){}
+if(!TG&&/[?&]ins=1/.test(location.search)&&!matchMedia("(display-mode: standalone)").matches)addEventListener("load",()=>{const d=document.createElement("div");d.className="insov";d.innerHTML=`<div class="insbx"><img src="icon-192.png" alt=""><b>Mustaqim Kutubxonasi</b><small>Telefoningizga ilova bo‘lib o‘rnatiladi — Telegram’siz, alohida belgidan ochiladi</small><button class="p" id="insgo">Ilovani o‘rnatish</button><button class="insno" onclick="this.closest('.insov').remove()">Keyinroq</button></div>`;document.body.appendChild(d);$("#insgo").onclick=()=>{appIns();d.remove()}});
+addEventListener("appinstalled",()=>{alert("Ilova o‘rnatildi ✓ Bosh ekrandagi «Mustaqim» belgisidan oching.")});
+function appIns(){if(TG){const u=location.href.split("#")[0].split("?")[0]+"?ins=1";try{TG.openLink(u,{try_browser:"chrome"})}catch(e){open(u,"_blank")}return}
 if(TG){if(confirm("Telegram bu telefonda ilovani bosh ekranga qo‘sha olmaydi. Brauzerda ochib, o‘sha yerdan o‘rnatamizmi?"))try{TG.openLink(location.href.split("#")[0])}catch(e){open(location.href,"_blank")}return}
 if(BIP){BIP.prompt();BIP.userChoice.finally(()=>{BIP=null});return}
 if(!TG&&matchMedia("(display-mode: standalone)").matches){alert("Ilova allaqachon o‘rnatilgan");return}
