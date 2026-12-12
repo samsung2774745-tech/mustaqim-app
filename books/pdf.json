@@ -2762,5 +2762,29 @@
   "np": 64,
   "d": "2026-12-12T17:06:29",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-187.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/muhammad-ali-sarbadorlar-roman.pdf",
+  "t": "Muhammad Ali. Sarbadorlar (roman)",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "uz",
+  "size": 22065743,
+  "np": 560,
+  "d": "2026-12-12T17:07:43",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/muhammad-ali-sarbadorlar-roman.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/kitob-188.pdf",
+  "t": "قواعد اللغة العربية الميسرة للاطفال",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 5526419,
+  "np": 33,
+  "d": "2026-12-12T17:07:42",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/kitob-188.jpg"
  }
 ]
