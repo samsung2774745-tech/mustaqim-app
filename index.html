@@ -1007,7 +1007,7 @@ const o=HL[P.id]||(HL[P.id]={}),pg=P.sel.p;(o[pg]||(o[pg]=[])).push({rs:ded(P.se
 function fnv(t){let h=0x811c9dc5;for(const c of new TextEncoder().encode(String(t||""))){h^=c;h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,"0")}
 function DELK(){try{return JSON.parse(localStorage.getItem("h100del")||"[]")}catch(e){return[]}}
 function arNew(){let s=0;try{s=+localStorage.getItem("h100ars")||0}catch(e){}return libA().filter(b=>isAr(b)&&b.d&&b.d>s&&Date.now()-b.d<12096e5).length}
-const ADM=()=>{try{return TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user&&TG.initDataUnsafe.user.id==7576666976}catch(e){return false}};
+const ADM=()=>{try{return TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user&&fnv(String(TG.initDataUnsafe.user.id))=="d09cc4ec"}catch(e){return false}};
 function admDel(id){const b=pdfOf(id);if(!b||!b.r)return;const go2=ok=>{if(!ok)return;const k=fnv(b.f),L=DELK();L.push(k);try{localStorage.setItem("h100del",JSON.stringify(L))}catch(e){}
  PR=PR.filter(x=>x.id!=id);if($("#sh")){chips();shelf()}const u="https://t.me/Mustaqiym_bot?start=del_"+k;if(TG&&TG.openTelegramLink)TG.openTelegramLink(u);else open(u,"_blank")};
  const q="«"+b.t+"» kitobini hamma uchun o‘chirasizmi?";if(TG&&TG.showConfirm)try{TG.showConfirm(q,go2);return}catch(e){}go2(confirm(q))}
