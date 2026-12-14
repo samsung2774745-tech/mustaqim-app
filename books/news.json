@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "quron-2026-12",
+  "d": "YANGI BO‘LIM",
+  "t": "Kutubxonada “Qur’on” bo‘limi ochildi",
+  "img": "books/news/quron-bolimi.jpg",
+  "x": "Alhamdulillah! Endi kutubxonamizda alohida “Qur’on” bo‘limi bor. Unda ikkita to‘liq Qur’oni Karim joylandi: biri Madina mushafi, ikkinchisi tajvidli nusxa. Kutubxona sahifasida “Qur’on” tugmasini bosing va istalgan joyingizdan, istalgan vaqtda tilovat qiling. Qayerda to‘xtaganingiz eslab qolinadi, keyingi safar shu joydan davom etasiz. Alloh tilovatlaringizni qabul qilsin!"
+ },
+ {
+  "id": "izoh-2026-12",
+  "d": "YANGI IMKONIYAT",
+  "t": "Endi har bir kitobga izoh yozish mumkin",
+  "img": "books/news/izohlar.jpg",
+  "x": "Kitob tagidagi “Kitob haqida” tugmasini bosing, oynaning pastida “Izohlar” bo‘limi chiqadi. Kitob sizga qanday foyda berganini yozing, boshqa kitobxonlarning fikrini o‘qing. Sizning bir og‘iz fikringiz boshqalarga yaxshi kitob tanlashda yordam beradi. Izoh ostida faqat ismingiz ko‘rinadi. Iltimos, odob bilan yozaylik."
+ }
+]
