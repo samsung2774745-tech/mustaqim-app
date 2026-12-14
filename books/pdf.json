@@ -2882,5 +2882,78 @@
   "np": 101,
   "d": "2026-12-14T10:00:03",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/ikp-7464.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-190.pdf",
+  "t": "فقه السيرة زيد بن عبد الكريم الزيد 1",
+  "a": "",
+  "desc": "",
+  "cat": "Fiqh",
+  "lang": "ar",
+  "size": 35275409,
+  "np": 699,
+  "d": "2026-12-14T16:59:46",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-190.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-191.pdf",
+  "t": "فقه السيرة زيد بن عبد الكريم الزيد 2",
+  "a": "",
+  "desc": "",
+  "cat": "Fiqh",
+  "lang": "ar",
+  "size": 37838851,
+  "np": 744,
+  "d": "2026-12-14T16:59:45",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-191.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-192.pdf",
+  "t": "كيف تتقن النحو؟",
+  "a": "",
+  "desc": "",
+  "cat": "Nahv",
+  "lang": "ar",
+  "size": 70173375,
+  "np": 553,
+  "d": "2026-12-14T16:59:44",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-192.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-193.pdf",
+  "t": "دروس البلاغة",
+  "a": "",
+  "desc": "",
+  "cat": "Aqida",
+  "lang": "ar",
+  "size": 2714222,
+  "np": 148,
+  "d": "2026-12-14T16:59:43",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-193.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-194.pdf",
+  "t": "كيف تتقن البلاغة",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 56124621,
+  "np": 528,
+  "d": "2026-12-14T16:59:42",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-194.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf4/pdf/kitob-201.pdf",
+  "t": "فتح الباري ١٨",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 14874489,
+  "np": 693,
+  "d": "2026-12-14T16:59:41",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-201.jpg",
+  "bw": 1
  }
 ]
