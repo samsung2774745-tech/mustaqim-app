@@ -2955,5 +2955,30 @@
   "d": "2026-12-14T16:59:41",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf4/cov/kitob-201.jpg",
   "bw": 1
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/kitob-199.pdf",
+  "t": "الرحيق المختوم",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 26270384,
+  "np": 521,
+  "d": "2026-12-14T17:01:49",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/kitob-199.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/kitob-200.pdf",
+  "t": "نور اليقين في سيرة سيد المرسلين",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 45430560,
+  "np": 352,
+  "d": "2026-12-14T17:01:48",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/kitob-200.jpg",
+  "bw": 1
  }
 ]
