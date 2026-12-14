@@ -1,5 +1,29 @@
 [
  {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/quron-madina.pdf",
+  "t": "Qur’oni Karim (Madina mushafi)",
+  "a": "",
+  "desc": "Madina mushafi: Qur’oni Karimning to‘liq nusxasi, 625 bet.",
+  "cat": "Qur’on",
+  "lang": "ar",
+  "size": 98615349,
+  "np": 625,
+  "d": "2026-12-14T20:06:47",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/quron-madina.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/quron-tajvidli.pdf",
+  "t": "Qur’oni Karim (tajvidli)",
+  "a": "",
+  "desc": "Qur’oni Karim, tajvid qoidalari bilan. To‘liq mushaf, 624 bet.",
+  "cat": "Qur’on",
+  "lang": "ar",
+  "size": 86467233,
+  "np": 624,
+  "d": "2026-12-14T20:06:47",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/quron-tajvidli.jpg"
+ },
+ {
   "file": "https://samsung2774745-tech.github.io/mustaqim-pdf/pdf/yusuf-surasining-tafsiri-5-kitob-lotin-2026.pdf",
   "t": "Yusuf surasining tafsiri 5-kitob",
   "a": "Daraxt nashri",
@@ -2980,53 +3004,5 @@
   "d": "2026-12-14T17:01:48",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/kitob-200.jpg",
   "bw": 1
- },
- {
-  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/big-quran-moviy-katta-1-qism.pdf",
-  "t": "Qur’oni Karim, katta harfli (1-qism)",
-  "a": "",
-  "desc": "Qur’oni Karim mushafi, katta harflar bilan. 1-qism.",
-  "cat": "Qur’on",
-  "lang": "ar",
-  "size": 81931274,
-  "np": 312,
-  "d": "2026-12-14T19:57:16",
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/big-quran-moviy-katta-1-qism.jpg"
- },
- {
-  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/big-quran-moviy-katta-2-qism.pdf",
-  "t": "Qur’oni Karim, katta harfli (2-qism)",
-  "a": "",
-  "desc": "Qur’oni Karim mushafi, katta harflar bilan. 2-qism.",
-  "cat": "Qur’on",
-  "lang": "ar",
-  "size": 82278196,
-  "np": 312,
-  "d": "2026-12-14T19:57:15",
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/big-quran-moviy-katta-2-qism.jpg"
- },
- {
-  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/quroni-karim-1-qism.pdf",
-  "t": "Qur’oni Karim (1-qism)",
-  "a": "",
-  "desc": "Qur’oni Karim mushafi. 1-qism.",
-  "cat": "Qur’on",
-  "lang": "ar",
-  "size": 49160739,
-  "np": 313,
-  "d": "2026-12-14T19:57:14",
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/quroni-karim-1-qism.jpg"
- },
- {
-  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf5/pdf/quroni-karim-2-qism.pdf",
-  "t": "Qur’oni Karim (2-qism)",
-  "a": "",
-  "desc": "Qur’oni Karim mushafi. 2-qism.",
-  "cat": "Qur’on",
-  "lang": "ar",
-  "size": 49392223,
-  "np": 312,
-  "d": "2026-12-14T19:57:13",
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf5/cov/quroni-karim-2-qism.jpg"
  }
 ]
