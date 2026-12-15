@@ -165,6 +165,7 @@
     "t": "32-bob: 1🔹2🔹3🔹4"
    }
   ],
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/halqa.jpg",
   "pdf": "r_https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/akrom-malik-halqa.pdf"
  },
  {
@@ -202,7 +203,8 @@
     "d": 2920,
     "t": "6-qism"
    }
-  ]
+  ],
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/peshonamdagi_nur.jpg"
  },
  {
   "id": "a_diqqat",
@@ -309,7 +311,8 @@
     "d": 720,
     "t": "20-qism: Xulosa"
    }
-  ]
+  ],
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/diqqat.jpg"
  },
  {
   "id": "a_onalik_sanati",
@@ -391,7 +394,8 @@
     "d": 1200,
     "t": "15-qism: Bola oilaviy qadryatlarini qanday tark etadi?: 1. Bolaning oilada o'rnini topa o"
    }
-  ]
+  ],
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/onalik_sanati.jpg"
  },
  {
   "id": "a_chunki_sen_allohsan",
@@ -498,6 +502,7 @@
     "d": 671,
     "t": "20-qism: ▫️1 ▫️ 2 ▫️3"
    }
-  ]
+  ],
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/chunki_sen_allohsan.jpg"
  }
 ]
