@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kitobni ulashish</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f6efd9;font-family:system-ui,sans-serif;color:#2b2416}
+.c{width:min(92vw,420px);text-align:center;padding:28px 22px;background:#fffaf0;border-radius:22px;box-shadow:0 6px 30px rgba(0,0,0,.12)}
+h1{font-size:19px;margin:0 0 6px}p{color:#7a6b4f;font-size:14px;margin:0 0 22px}
+button{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;border:0;border-radius:16px;background:#c39a4b;color:#fff;font:700 17px system-ui,sans-serif;cursor:pointer}
+svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#m{margin-top:14px;font-size:13px;color:#7a6b4f}</style></head>
+<body><div class="c"><h1 id="t"></h1><p>Mustaqim kutubxonasi</p><button id="b"><svg viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Ulashish</button><div id="m"></div></div>
+<script>const q=new URLSearchParams(location.search),T=q.get("t")||"",X=q.get("x")||"",U=q.get("u")||"";document.getElementById("t").textContent="«"+T+"»";
+const m=document.getElementById("m");document.getElementById("b").onclick=async()=>{try{if(navigator.share){await navigator.share({title:T,text:X,url:U});return}}catch(e){if(e&&e.name=="AbortError")return}
+try{await navigator.clipboard.writeText(X+"\n"+U);m.textContent="Havola nusxalandi, xohlagan joyga joylashingiz mumkin"}catch(_){m.textContent=U}};</script></body></html>
