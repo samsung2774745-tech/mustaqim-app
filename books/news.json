@@ -1,16 +1,9 @@
 [
  {
-  "id": "quron-2026-12",
-  "d": "YANGI BO‘LIM",
-  "t": "Kutubxonada “Qur’on” bo‘limi ochildi",
-  "img": "books/news/quron-bolimi.jpg",
-  "x": "Alhamdulillah! Endi kutubxonamizda alohida “Qur’on” bo‘limi bor. Unda ikkita to‘liq Qur’oni Karim joylandi: biri Madina mushafi, ikkinchisi yana bir to‘liq mushaf. Kutubxona sahifasida “Qur’on” tugmasini bosing va istalgan joyingizdan, istalgan vaqtda tilovat qiling. Qayerda to‘xtaganingiz eslab qolinadi, keyingi safar shu joydan davom etasiz. Alloh tilovatlaringizni qabul qilsin!"
- },
- {
-  "id": "izoh-2026-12",
-  "d": "YANGI IMKONIYAT",
-  "t": "Endi har bir kitobga izoh yozish mumkin",
-  "img": "books/news/izohlar.jpg",
-  "x": "Kitob tagidagi “Kitob haqida” tugmasini bosing, oynaning pastida “Izohlar” bo‘limi chiqadi. Kitob sizga qanday foyda berganini yozing, boshqa kitobxonlarning fikrini o‘qing. Sizning bir og‘iz fikringiz boshqalarga yaxshi kitob tanlashda yordam beradi. Izoh ostida faqat ismingiz ko‘rinadi. Iltimos, odob bilan yozaylik."
+  "id": "audio-2026-12",
+  "d": "XUSHXABAR",
+  "t": "Endi ilovada audio kitoblar bor!",
+  "img": "books/news/audio-kitoblar.jpg",
+  "x": "Alhamdulillah! Kutubxonamizga audio kitoblar qo‘shildi. Hozircha 5 ta kitob bor: Halqa, Peshonamdagi nur, Diqqat, Onalik san’ati va Chunki Sen Allohsan.\n\nQanday tinglanadi: pastki menyudagi «Audio» tugmasini bosing, kitobni tanlang va katta ijro tugmasini bosing.\n\nQulayliklari:\n• uy ishlarini qilib yoki yo‘lda ketayotib tinglashingiz mumkin\n• qayerda to‘xtaganingiz eslab qolinadi, keyingi safar shu joydan davom etadi\n• tezlikni o‘zgartirsa bo‘ladi (1.25x, 1.5x, 2x)\n• uyqu taymeri: belgilangan vaqtdan keyin o‘zi to‘xtaydi\n• boshqa bo‘limga o‘tsangiz ham tinglash davom etadi\n• «Halqa»ni ham tinglash, ham o‘qish mumkin\n\nYaqinlaringizga ham ulashing. Yangi audio kitoblar tez orada qo‘shiladi, in shaa Alloh!"
  }
 ]
