@@ -166,7 +166,10 @@
    }
   ],
   "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/halqa.jpg",
-  "pdf": "r_https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/akrom-malik-halqa.pdf"
+  "pdf": "r_https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/akrom-malik-halqa.pdf",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_peshonamdagi_nur",
@@ -204,7 +207,10 @@
     "t": "6-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/peshonamdagi_nur.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/peshonamdagi_nur.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_diqqat",
@@ -312,7 +318,10 @@
     "t": "20-qism: Xulosa"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/diqqat.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/diqqat.jpg",
+  "c": [
+   "odob"
+  ]
  },
  {
   "id": "a_onalik_sanati",
@@ -395,7 +404,11 @@
     "t": "15-qism: Bola oilaviy qadryatlarini qanday tark etadi?: 1. Bolaning oilada o'rnini topa o"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/onalik_sanati.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/onalik_sanati.jpg",
+  "c": [
+   "ayol",
+   "bola"
+  ]
  },
  {
   "id": "a_chunki_sen_allohsan",
@@ -503,7 +516,10 @@
     "t": "20-qism: ▫️1 ▫️ 2 ▫️3"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/chunki_sen_allohsan.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/chunki_sen_allohsan.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_halol_luqma",
@@ -601,7 +617,10 @@
     "t": "18-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/halol_luqma.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/halol_luqma.jpg",
+  "c": [
+   "odob"
+  ]
  },
  {
   "id": "a_dor_ostidagi_odam",
@@ -639,7 +658,10 @@
     "t": "6-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/dor_ostidagi_odam.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/dor_ostidagi_odam.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_jangchi",
@@ -682,7 +704,10 @@
     "t": "7-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/jangchi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/jangchi.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_qiyomat_va_oxirat",
@@ -760,7 +785,10 @@
     "t": "14-qism: ▫️1-қисм ▫️ 2-қисм"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/qiyomat_va_oxirat.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/qiyomat_va_oxirat.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_iskanja",
@@ -828,7 +856,10 @@
     "t": "12-qism: ▫️1-қисм ▫️ 2-қисм"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/iskanja.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/iskanja.jpg",
+  "c": [
+   "ayol"
+  ]
  },
  {
   "id": "a_yashash_fursati",
@@ -866,7 +897,10 @@
     "t": "6-qism: 1-қисм | 2-қисм"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/yashash_fursati.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/yashash_fursati.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_devona",
@@ -944,7 +978,10 @@
     "t": "14-qism: 1-қисм | 2-қисм"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/devona.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio2/cov/devona.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_duo_va_zikr",
@@ -972,7 +1009,10 @@
     "t": "4-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/duo_va_zikr.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/duo_va_zikr.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_jumali",
@@ -1035,7 +1075,10 @@
     "t": "11-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jumali.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jumali.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_songgi_tofon",
@@ -1093,7 +1136,10 @@
     "t": "10-qism: 1-қисм | 2-қисм"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/songgi_tofon.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/songgi_tofon.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_100_buyuk_shaxs",
@@ -1606,7 +1652,10 @@
     "t": "101-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio3/cov/100_buyuk_shaxs.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio3/cov/100_buyuk_shaxs.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_vido_choqqisi",
@@ -1634,7 +1683,10 @@
     "t": "4-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/vido_choqqisi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/vido_choqqisi.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_ey_qizim",
@@ -1712,7 +1764,12 @@
     "t": "14-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ey_qizim.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ey_qizim.jpg",
+  "c": [
+   "ayol",
+   "bola",
+   "odob"
+  ]
  },
  {
   "id": "a_bomdod_oqidingizmi",
@@ -1735,7 +1792,10 @@
     "t": "3-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/bomdod_oqidingizmi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/bomdod_oqidingizmi.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_umumiy_tarif",
@@ -1858,7 +1918,10 @@
     "t": "23-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/umumiy_tarif.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/umumiy_tarif.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_farzand_tarbiyalash",
@@ -1956,7 +2019,11 @@
     "t": "18-qism: 📎 Tasnim nashriyoti"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/farzand_tarbiyalash.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/farzand_tarbiyalash.jpg",
+  "c": [
+   "ayol",
+   "bola"
+  ]
  },
  {
   "id": "a_buyuk_shaxsiyat",
@@ -2024,7 +2091,11 @@
     "t": "12-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/buyuk_shaxsiyat.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/buyuk_shaxsiyat.jpg",
+  "c": [
+   "odob",
+   "iymon"
+  ]
  },
  {
   "id": "a_yonayotgan_buxoro",
@@ -2092,7 +2163,10 @@
     "t": "12-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/yonayotgan_buxoro.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/yonayotgan_buxoro.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_alvido_buxoro",
@@ -2165,7 +2239,10 @@
     "t": "13-qism: \"Ёнаётган Бухоро\"нинг давоми"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/alvido_buxoro.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/alvido_buxoro.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_jazosiz_tarbiya",
@@ -2268,7 +2345,10 @@
     "t": "19-qism: Мавзу: Китобнинг якуний хулосаси"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jazosiz_tarbiya.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jazosiz_tarbiya.jpg",
+  "c": [
+   "bola"
+  ]
  },
  {
   "id": "a_dorul_arqam",
@@ -2351,7 +2431,10 @@
     "t": "15-qism: 7) Сабр; 8) Тадрижийлик; 9) Сабот; 10) Таваккул; 11) Умид; 12) Миннат қилмаслик."
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/dorul_arqam.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/dorul_arqam.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_bir_olima_qiz",
@@ -2444,7 +2527,10 @@
     "t": "17-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/bir_olima_qiz.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/bir_olima_qiz.jpg",
+  "c": [
+   "ayol"
+  ]
  },
  {
   "id": "a_jazosiztarbiya_2",
@@ -2502,7 +2588,10 @@
     "t": "10-qism: Мавзулар:"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jazosiztarbiya_2.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/jazosiztarbiya_2.jpg",
+  "c": [
+   "bola"
+  ]
  },
  {
   "id": "a_2_chunki_sen_allohsan",
@@ -2570,7 +2659,10 @@
     "t": "12-qism: Ал-Бадиъ | ٱلْبَدِيعُ"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/2_chunki_sen_allohsan.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/2_chunki_sen_allohsan.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_saodatli_oila",
@@ -2653,7 +2745,11 @@
     "t": "15-qism: * Маҳзунлик"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/saodatli_oila.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/saodatli_oila.jpg",
+  "c": [
+   "ayol",
+   "odob"
+  ]
  },
  {
   "id": "a_mahramiyat_tarbiyasi",
@@ -2711,7 +2807,11 @@
     "t": "10-qism: * Тажовуз ўзи нима"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/mahramiyat_tarbiyasi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/mahramiyat_tarbiyasi.jpg",
+  "c": [
+   "ayol",
+   "bola"
+  ]
  },
  {
   "id": "a_olim_qabr",
@@ -2809,7 +2909,10 @@
     "t": "18-qism: Дўзах хабарлари (давоми)"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/olim_qabr.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/olim_qabr.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_arrahiq_almaxtum_audio",
@@ -3202,7 +3305,10 @@
     "t": "77-qism: 76-qism (Yakuniy): Ruhiy kamolotlari va oliy axloqlari"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/arrahiq_almaxtum_audio.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/arrahiq_almaxtum_audio.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_alvido_vatan",
@@ -3240,7 +3346,10 @@
     "t": "6-qism: Afg'onistonga hijrat. Dehqonlar. Asiralar. Iztirob. Og'ir damlar. Xotima"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/alvido_vatan.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/alvido_vatan.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_tavba",
@@ -3398,7 +3507,10 @@
     "t": "30-qism: 7) \"Mendan boshqasi gunohlarni kechira olmaydi\""
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/tavba.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/tavba.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_yosh_bola_demang",
@@ -3476,7 +3588,10 @@
     "t": "14-qism: Dinimiz bolalarni urishga buyuradimi?; Qur'on ta'limining muhim jihatlari; Bolal"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/yosh_bola_demang.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/yosh_bola_demang.jpg",
+  "c": [
+   "bola"
+  ]
  },
  {
   "id": "a_eng_baxtli_oila",
@@ -3589,7 +3704,11 @@
     "t": "21-qism: Oilada kuchlar to'qnashuvi; Turmushning ijtimoiy va shaxsiy jihatlari"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/eng_baxtli_oila.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/eng_baxtli_oila.jpg",
+  "c": [
+   "ayol",
+   "odob"
+  ]
  },
  {
   "id": "a_izlash",
@@ -3637,7 +3756,10 @@
     "t": "8-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/izlash.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/izlash.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_vaqt_qadri",
@@ -3710,7 +3832,10 @@
     "t": "13-qism: Yoshingiz ulg'aygan paytda tashvishingiz ko'proq va zaifhol bo'lasiz; Yigitlik i"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/vaqt_qadri.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/vaqt_qadri.jpg",
+  "c": [
+   "odob"
+  ]
  },
  {
   "id": "a_gazablanma",
@@ -3798,7 +3923,10 @@
     "t": "16-qism: G'azablangan kishiga eslatmalar"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/gazablanma.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/gazablanma.jpg",
+  "c": [
+   "odob"
+  ]
  },
  {
   "id": "a_ishq_imtihoni",
@@ -3881,7 +4009,10 @@
     "t": "15-qism: Majburlab uzatish mumkinmi?; Oiladagilar farzandlariga to'siq qo'yishlari mumkin"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ishq_imtihoni.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ishq_imtihoni.jpg",
+  "c": [
+   "ayol"
+  ]
  },
  {
   "id": "a_allohga_bandalik",
@@ -3959,7 +4090,10 @@
     "t": "14-qism: Abdulloh ibn Ja'far va jo'mardlik"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/allohga_bandalik.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/allohga_bandalik.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_savdogar_sahobalar",
@@ -4052,7 +4186,10 @@
     "t": "17-qism: Xotima"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/savdogar_sahobalar.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/savdogar_sahobalar.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_fotimaning_bolasi",
@@ -4095,7 +4232,10 @@
     "t": "7-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/fotimaning_bolasi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/fotimaning_bolasi.jpg",
+  "c": [
+   "badiiy"
+  ]
  },
  {
   "id": "a_ramazon_songgi",
@@ -4128,7 +4268,10 @@
     "t": "5-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ramazon_songgi.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/ramazon_songgi.jpg",
+  "c": [
+   "iymon"
+  ]
  },
  {
   "id": "a_muhabbatning_besh_tili",
@@ -4211,7 +4354,11 @@
     "t": "15-qism: Muhabbatning 5 tili TESTI (erkak va ayol uchun)"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/muhabbatning_besh_tili.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/muhabbatning_besh_tili.jpg",
+  "c": [
+   "ayol",
+   "odob"
+  ]
  },
  {
   "id": "a_tarbiyada_xatolar",
@@ -4279,7 +4426,10 @@
     "t": "12-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/tarbiyada_xatolar.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/tarbiyada_xatolar.jpg",
+  "c": [
+   "bola"
+  ]
  },
  {
   "id": "a_men_yusuf",
@@ -4367,6 +4517,9 @@
     "t": "16-qism"
    }
   ],
-  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/men_yusuf.jpg"
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/men_yusuf.jpg",
+  "c": [
+   "iymon"
+  ]
  }
 ]
