@@ -3559,5 +3559,30 @@
   "d": "2026-12-16T21:18:48",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf2/cov/kitob-243.jpg",
   "bw": 1
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/kitob-244-1-qism.pdf",
+  "t": "كتاب فتح الرباني الشوكاني (1-qism)",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 60775617,
+  "np": 3187,
+  "d": "2026-12-16T21:21:11",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf2/cov/kitob-244-1-qism.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/kitob-244-2-qism.pdf",
+  "t": "كتاب فتح الرباني الشوكاني (2-qism)",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "ar",
+  "size": 64085678,
+  "np": 3186,
+  "d": "2026-12-16T21:21:10",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf2/cov/kitob-244-2-qism.jpg",
+  "bw": 1
  }
 ]
