@@ -3204,5 +3204,18 @@
   "np": 138,
   "d": "2026-12-16T20:00:45",
   "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf2/cov/kitob-215.jpg"
+ },
+ {
+  "file": "https://samsung2774745-tech.github.io/mustaqim-pdf2/pdf/purma-no-duolar.pdf",
+  "t": "Purma'no Duolar",
+  "a": "",
+  "desc": "",
+  "cat": "Iymoniy",
+  "lang": "uz",
+  "size": 718600,
+  "np": 80,
+  "d": "2026-12-16T20:08:37",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-pdf2/cov/purma-no-duolar.jpg",
+  "bw": 1
  }
 ]
