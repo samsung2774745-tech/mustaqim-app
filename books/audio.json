@@ -1,5 +1,21 @@
 [
  {
+  "id": "a_100_yil_oldin",
+  "t": "100 yil oldin biz haqimizda aytilgan gaplar",
+  "a": "Halqa kitobidan · Amir Olimxon va Shermuhammadbek suhbati",
+  "cover": "https://samsung2774745-tech.github.io/mustaqim-audio1/cov/halqa.jpg",
+  "c": [
+   "iymon"
+  ],
+  "parts": [
+   {
+    "u": "https://samsung2774745-tech.github.io/mustaqim-audio7/parcha/100_yil_oldin.mp3",
+    "d": 200,
+    "t": "Parcha"
+   }
+  ]
+ },
+ {
   "id": "a_halqa",
   "t": "Halqa",
   "a": "Akrom Malik · o‘quvchi: Shams Solih, Muhammad Nur",
